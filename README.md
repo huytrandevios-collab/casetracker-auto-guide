@@ -3,6 +3,7 @@
 Track US immigration cases (USCIS receipt numbers & NVC progress), monthly Visa Bulletin priority dates, and CSPA age calculation across **iOS, Android, and Web**.
 
 👉 **Official Website:** https://casetrackerauto.com
+🍎 **Download on Apple App Store (iOS):** https://apps.apple.com/us/app/casetracker-auto/id6762039740
 
 ## Key Features
 - **USCIS & NVC Case Tracking:** Real-time case status updates and milestone notifications.
